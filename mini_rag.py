@@ -170,4 +170,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-print(load_documents.__doc__)
