@@ -1,0 +1,13 @@
+# Python 虚拟环境（每台机器自己生成，不提交）
+.venv/
+
+# Python 运行缓存
+__pycache__/
+*.pyc
+
+# PyCharm 项目配置（含本地路径，不该提交）
+.idea/
+
+# 学习用的临时脚本，不属于项目
+learn_python.py
+practice.py
